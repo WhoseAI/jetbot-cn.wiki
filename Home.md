@@ -1,7 +1,6 @@
-Welcome to the jetbot-cn wiki!
 欢迎使用JetBot Wiki！在这里，您可以找到启动、运行JetBot所需的一切。
 
-如果您遇到任何问题，请[告诉我们](https://github.com/WhoseAI/Jetbot_CN/issues)！
+如果您遇到任何问题，请[进到这里提交问题](https://github.com/WhoseAI/Jetbot_CN/issues)！
 
 ### 入门
 > 我们建议您在进行JetBot项目之前，先查看[Getting Started with Jetson Nano Developer Kit](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit)指南，以确保您熟悉Jetson Nano及操作。
