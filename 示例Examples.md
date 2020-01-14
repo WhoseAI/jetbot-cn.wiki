@@ -1,8 +1,8 @@
-本页列出了JetBot随附的示例。
+本页列出了JetBot随附的Examples。
 
 > 确保按照[软件设置](软件设置)中所述将机器人连接到WiFi。
 
-### 示例 1 - 基本动作
+### 示例 1 - Basic Motion
 
 在此示例中，我们将通过从Web浏览器进行编程控制JetBot。
 
@@ -15,7 +15,7 @@
 4. 在notebook打开并运行 [``basic_motion.ipynb``](../../jetbot/blob/master/notebooks/basic_motion/basic_motion.ipynb)
     > 确保JetBot有足够的移动空间。
 
-### 示例 2 - 遥控
+### 示例 2 - Teleoperation 摇杆控制
 
 > 运行此示例需要将游戏手柄连接到您的工作站。
 
@@ -30,7 +30,7 @@
 4. 导航至``~/Notebooks/teleoperation/``
 5. 打开并运行[``teleoperation.ipynb``](../../jetbot/blob/master/notebooks/teleoperation/teleoperation.ipynb)
 
-### 示例 3 - 避障
+### 示例 3 - Collision Avoidance 避障
 
 在此示例中，我们将收集一个 *image classification*数据集，该数据集将用于帮助确保JetBot的安全！我们将教JetBot检测``free``和``blocked``两种情况。我们将使用此AI classifier防止JetBot进入危险区域。
 
@@ -53,7 +53,6 @@
 
 ##### Option 1 - 在Jetson nano上训练
 1. 关闭Jetson Nano并拔下micro usb充电线
-
 2. 使用5V电源为Jetson Nano供电。
 3. 通过浏览器导航至``http://<jetbot_ip_address>:8888``连接Jetbot
 4. 使用默认密码登录 ``jetbot``
@@ -63,7 +62,6 @@
 
 ##### Option 2 - 在其他GPU machine训练
 1. 连接到已安装PyTorch且正在运行Jupyter Lab服务器的机器
-
 2. 将避障[training notebook](../../jetbot/blob/master/notebooks/collision_avoidance/train_model.ipynb)移动到此机器
 3. 打开并运行``train_model.ipynb``
 
@@ -72,7 +70,6 @@
 <a href="http://bbs.gpuworld.cn/resources/Git/JL03c_Live-demo.png"><img src="http://bbs.gpuworld.cn/resources/Git/JL03c_Live-demo.png" height="320"></a>
 
 1. 通过充电宝为Jetbot供电
-
 2. 重新导航至 ``http://<jetbot_ip_address>:8888``连接Jetbot
 3. 使用默认密码登录 ``jetbot``
 4. 通过选择``Kernel`` -> ``Shutdown All Kernels...``关闭其他所有正在运行的进程
@@ -86,14 +83,12 @@
 
 [![](http://img.youtube.com/vi/6cLk9TSgFSw/0.jpg)](http://player.polyv.net/videos/player.swf?vid=ccc3f210f3434a7a292c9f25bfdf3de0_c "Launching of JetBots")
 
-### 示例 4 - 对象跟随
-
+### 示例 4 - Object Following 对象跟随
 
 在这个例子中，我们将使用预先训练的模型使JetBot能够检测像`Person`，`Cup`和`Dog`的普通物体并跟随。在执行此示例时，JetBot将同时运行示例3中的避障模型，以确保其安全！
 <a href="http://bbs.gpuworld.cn/resources/Git/JL04_Object-Following.png"><img src="http://bbs.gpuworld.cn/resources/Git/JL04_Object-Following.png" height="320"></a>
 
 1. 通过浏览器导航至``http://<jetbot_ip_address>:8888``连接Jetbot
-
 2. 通过选择``Kernel`` -> ``Shutdown All Kernels...``关闭其他所有正在运行的进程
 3. 导航至``~/Notebooks/object_following/``
 4. 将预先训练模型[ssd_mobilenet_v2_coco.engine](https://drive.google.com/open?id=1RnNBHPDphIOWwHCSfeMCWQ7XN3w3tKFD) 移动到此文件夹
@@ -110,7 +105,6 @@
 ## Next
 
 使JetBot更智能
-
 
 * 收集更多避障的数据
 * 试用不同的神经网络架构（[torchvision](https://pytorch.org/docs/stable/torchvision/models.html)包中有很多！）
