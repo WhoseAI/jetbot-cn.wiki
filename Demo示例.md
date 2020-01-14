@@ -21,7 +21,7 @@
 
 在此示例中，我们将远程遥控JetBot，查看实时视频并保存截图！
 
-<a href="images/JL02_Teleoperation.png"><img src="images/JL02_Teleoperation.png" height="320"></a>
+<a href="http://bbs.gpuworld.cn/resources/Git/JL02_Teleoperation.png"><img src="http://bbs.gpuworld.cn/resources/Git/JL02_Teleoperation.png" height="320"></a>
 
 1. 通过浏览器导航至``http://<jetbot_ip_address>:8888``连接Jetbot
 
@@ -38,7 +38,7 @@
 
 > 我们提供了[预先训练的模型](https://drive.google.com/open?id=1UsRax8bR3R-e-0-80KfH2zAt-IyRPtnW) 因此您可以依据需求跳至Step 3，该模型使用带有广角的Raspberry Pi V2 Camera收集的有限数据进行训练。
 
-<a href="images/JL03a_Data-Collection.png"><img src="images/JL03a_Data-Collection.png" height="320"></a>
+<a href="http://bbs.gpuworld.cn/resources/Git/JL03a_Data-Collection.png"><img src="http://bbs.gpuworld.cn/resources/Git/JL03a_Data-Collection.png" height="320"></a>
 
 1. 通过浏览器导航至``http://<jetbot_ip_address>:8888``连接Jetbot
 
@@ -49,7 +49,7 @@
 
 #### Step 2 - 训练神经网络
 
-<a href="images/JL03b_Training.png"><img src="images/JL03b_Training.png" height="320"></a>
+<a href="http://bbs.gpuworld.cn/resources/Git/JL03b_Training.png"><img src="http://bbs.gpuworld.cn/resources/Git/JL03b_Training.png" height="320"></a>
 
 ##### Option 1 - 在Jetson nano上训练
 1. 关闭Jetson Nano并拔下micro usb充电线
@@ -69,7 +69,7 @@
 
 #### Step 3 - 在JetBot上运行实时演示
 
-<a href="images/JL03c_Live-demo.png"><img src="images/JL03c_Live-demo.png" height="320"></a>
+<a href="http://bbs.gpuworld.cn/resources/Git/JL03c_Live-demo.png"><img src="http://bbs.gpuworld.cn/resources/Git/JL03c_Live-demo.png" height="320"></a>
 
 1. 通过充电宝为Jetbot供电
 
@@ -90,7 +90,7 @@
 
 
 在这个例子中，我们将使用预先训练的模型使JetBot能够检测像`Person`，`Cup`和`Dog`的普通物体并跟随。在执行此示例时，JetBot将同时运行示例3中的避障模型，以确保其安全！
-<a href="images/JL04_Object-Following.png"><img src="images/JL04_Object-Following.png" height="320"></a>
+<a href="http://bbs.gpuworld.cn/resources/Git/JL04_Object-Following.png"><img src="http://bbs.gpuworld.cn/resources/Git/JL04_Object-Following.png" height="320"></a>
 
 1. 通过浏览器导航至``http://<jetbot_ip_address>:8888``连接Jetbot
 
