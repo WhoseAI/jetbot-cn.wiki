@@ -6,7 +6,7 @@
 
 在此示例中，我们将通过从Web浏览器进行编程控制JetBot。
 
-<a href="images/JL01_Basic-Motion.png"><img src="images/JL01_Basic-Motion.png" height="320"></a>
+<a href="http://bbs.gpuworld.cn/resources/Git/JL01_Basic-Motion.png"><img src="http://bbs.gpuworld.cn/resources/Git/JL01_Basic-Motion.png" height="320"></a>
 
 1. 通过浏览器导航至``http://<jetbot_ip_address>:8888``连接Jetbot
 
