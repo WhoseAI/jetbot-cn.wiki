@@ -105,7 +105,7 @@
 
 该视频显示JetBot跟随人并避免障碍
 
-[![](http://img.youtube.com/vi/MBUEbU9Q6wg/0.jpg)](http://www.youtube.com/watch?v=MBUEbU9Q6wg "Dancing with JetBot")
+[![](http://img.youtube.com/vi/MBUEbU9Q6wg/0.jpg)](http://player.polyv.net/videos/player.swf?vid=ccc3f210f39e9fea8b766d54af6757d8_c "Dancing with JetBot")
 
 ## Next
 
