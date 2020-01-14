@@ -84,7 +84,7 @@
 
 该视频显示了多个JetBots运行避障
 
-[![](http://img.youtube.com/vi/6cLk9TSgFSw/0.jpg)](http://www.youtube.com/watch?v=6cLk9TSgFSw "Launching of JetBots")
+[![](http://img.youtube.com/vi/6cLk9TSgFSw/0.jpg)](http://player.polyv.net/videos/player.swf?vid=ccc3f210f3434a7a292c9f25bfdf3de0_c "Launching of JetBots")
 
 ### 示例 4 - 对象跟随
 
