@@ -6,7 +6,7 @@
 > 我们建议您在进行JetBot项目之前，先查看[Getting Started with Jetson Nano Developer Kit](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit)指南，以确保您熟悉Jetson Nano及操作。
 
 按照以下步骤操作，您将可以启动并操作JetBot！
-1. 按照[硬件列表](硬件列表)获得硬件
+1. 按照[硬件列表（BOM）](硬件列表)获得硬件
 2. 查看[硬件安装](硬件安装)
 3. 查看[软件设置](软件设置)
 4. 运行[示例](示例)
