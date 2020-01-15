@@ -5,11 +5,9 @@
 ### 示例 1 - Basic Motion
 
 在此示例中，我们将通过从Web浏览器进行编程控制JetBot。
-
 <a href="http://bbs.gpuworld.cn/resources/Git/JL01_Basic-Motion.png"><img src="http://bbs.gpuworld.cn/resources/Git/JL01_Basic-Motion.png" height="320"></a>
 
 1. 通过浏览器导航至``http://<jetbot_ip_address>:8888``连接Jetbot
-
 2. 使用默认密码登录 ``jetbot``
 3. 导航至``~/Notebooks/basic_motion/``
 4. 在notebook打开并运行 [``basic_motion.ipynb``](../../jetbot/blob/master/notebooks/basic_motion/basic_motion.ipynb)
@@ -24,7 +22,6 @@
 <a href="http://bbs.gpuworld.cn/resources/Git/JL02_Teleoperation.png"><img src="http://bbs.gpuworld.cn/resources/Git/JL02_Teleoperation.png" height="320"></a>
 
 1. 通过浏览器导航至``http://<jetbot_ip_address>:8888``连接Jetbot
-
 2. 使用默认密码登录 ``jetbot``
 3. 通过选择``Kernel`` -> ``Shutdown All Kernels...``关闭其他所有正在运行的进程
 4. 导航至``~/Notebooks/teleoperation/``
@@ -41,7 +38,6 @@
 <a href="http://bbs.gpuworld.cn/resources/Git/JL03a_Data-Collection.png"><img src="http://bbs.gpuworld.cn/resources/Git/JL03a_Data-Collection.png" height="320"></a>
 
 1. 通过浏览器导航至``http://<jetbot_ip_address>:8888``连接Jetbot
-
 2. 使用默认密码登录 ``jetbot``
 2. 通过选择``Kernel`` -> ``Shutdown All Kernels...``关闭其他所有正在运行的进程
 3. 导航至``~/Notebooks/collision_avoidance/``
@@ -93,7 +89,7 @@
 3. 导航至``~/Notebooks/object_following/``
 4. 将预先训练模型[ssd_mobilenet_v2_coco.engine](https://drive.google.com/open?id=1RnNBHPDphIOWwHCSfeMCWQ7XN3w3tKFD) 移动到此文件夹
     > Also make sure the collision avoidance model from 示例 3 is in ``~/Notebooks/collision_avoidance``
-4. 打开并运行``live_demo.ipynb``
+5. 打开并运行``live_demo.ipynb``
     > 保持谨慎，并给JetBot足够的空间移动。
 
 #### 视频
