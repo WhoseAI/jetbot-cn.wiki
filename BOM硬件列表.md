@@ -18,8 +18,8 @@
 | USB连接线 | 1 | $6.99 | [Amazon](http://amzn.com/B01N337FQF/) | Type A to Micro, right angle |
 | *PiOLED* 显示屏 | 1 | $14.95 | [Adafruit](http://adafru.it/3527), [Amazon](https://amzn.to/2GgxUxX) |  |
 | *PiOLED* 接头 | 1 | $5.95 | [Adafruit](http://adafru.it/1541), [Amazon](https://amzn.to/2taLSJf), [Sparkfun](https://www.sparkfun.com/products/12792) | 2x(3+) right angle male |
-| 车体 | 1 | -- | [STL file](../../jetbot/blob/master/assets/chassis.stl) | see [3D printing](3d-printing) | |
-| 摄像头座 | 1 | -- | [STL file](../../jetbot/blob/master/assets/camera_mount.stl) | see [3D printing](3d-printing) |
+| 车体 | 1 | -- | [STL file](../../jetbot/blob/master/assets/chassis.stl) | see [3D打印](3D打印) | |
+| 摄像头座 | 1 | -- | [STL file](../../jetbot/blob/master/assets/camera_mount.stl) | see [3D打印](3D打印) |
 
 ### -摄像头
 
