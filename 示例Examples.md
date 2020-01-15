@@ -33,7 +33,7 @@
 
 #### Step 1 - 在JetBot上收集数据
 
-> 我们提供了[预先训练的模型](https://drive.google.com/open?id=1UsRax8bR3R-e-0-80KfH2zAt-IyRPtnW) 因此您可以依据需求跳至Step 3，该模型使用带有广角的Raspberry Pi V2 Camera收集的有限数据进行训练。
+> 我们提供了[预先训练的模型（提取码kkmt）](https://pan.baidu.com/s/1t-VGxV16bX9MQKqjQN4EsQ)，您可以依据需求跳至Step 3，该模型使用带有广角的Raspberry Pi V2 Camera收集的有限数据进行训练。
 
 <a href="http://bbs.gpuworld.cn/resources/Git/JL03a_Data-Collection.png"><img src="http://bbs.gpuworld.cn/resources/Git/JL03a_Data-Collection.png" height="320"></a>
 
