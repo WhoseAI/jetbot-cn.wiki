@@ -14,15 +14,14 @@
 ### 一起参与讨论
 
 提出问题、提出建议、分享项目...
-
-* 创建[问题](../../issues)
-* 在[论坛](https://devtalk.nvidia.com/default/board/139/jetson-embedded-systems/)中分享你的项目
+* 创建[问题](../../jetbot-cn/issues)
+* 在[NVIDIA开发者论坛](https://devtalk.nvidia.com/default/board/139/jetson-embedded-systems/)中分享你的项目
 
 ### 其他链接
 * [第三方套件](第三方套件)
-* [关于电池](关于电池)
+* [电池供电时的小提示](电池供电时的小提示)
 * [3D打印](3D打印)
 * [jetbot_ros-机器人操作系统（ROS）端口](https://github.com/dusty-nv/jetbot_ros)
-* [人工智能制造者网络研讨会](https://info.nvidia.com/ai-for-makers-learn-with-jetbot-reg-page.html?nvid=nv-int-84114)
-* [torch2trt-轻松转换PyTorch到TensorRT](https://github.com/NVIDIA-AI-IOT/torch2trt)
-* [trt_pose-快速辨识人体姿势](https://github.com/NVIDIA-AI-IOT/trt_pose)
+* [NVIDIA-AI创客网络研讨会](https://info.nvidia.com/ai-for-makers-learn-with-jetbot-reg-page.html?nvid=nv-int-84114)
+* [应用：torch2trt-轻松转换PyTorch模型到TensorRT](https://github.com/NVIDIA-AI-IOT/torch2trt)
+* [应用：trt_pose-快速辨识人体姿势](https://github.com/NVIDIA-AI-IOT/trt_pose)
